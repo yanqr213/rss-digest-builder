@@ -1,0 +1,22 @@
+{
+  "title": "Tech Research Digest",
+  "timeout": 15,
+  "user_agent": "rss-digest-builder-example/0.1",
+  "cache_file": ".cache/rss-cache.json",
+  "since_days": 14,
+  "include": ["python", "ai", "security"],
+  "exclude": ["sponsored", "advertisement"],
+  "sort": "date-desc",
+  "feeds": [
+    {
+      "name": "Python Insider",
+      "url": "https://blog.python.org/feeds/posts/default",
+      "include": ["python"]
+    },
+    {
+      "name": "Example Atom Feed",
+      "url": "https://example.com/feed.xml",
+      "enabled": false
+    }
+  ]
+}
